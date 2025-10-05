@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Студия звукозаписи</title>
+    <meta property="og:image" content="images/hero.png">
 
    <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,6 +12,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
 </head>
 
 <body>
@@ -19,7 +21,7 @@
         <div class="container">
             <div class="header__inner">
                 <a href="https://vk.com/zvuk74lr" class="logo">На Смолино</a>
-                <nav class="nav">
+                <nav>
                     <ul class="nav__list">
                         <li class="nav__item"><a href="https://vk.com/zvuk74lr" class="nav__link">Мы VK</a></li>
                         <li class="nav__item"><a href="#menu" class="nav__link">Цены</a></li>
@@ -35,6 +37,24 @@
                 </button>
             </div>
         </div>
+
+        
+        <!-- бургер -->
+      <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+       <!-- Мобильное меню  -->
+      <div class="mobile-nav" id="mobileNav">
+        <a href="#">Мы VK</a>
+        <a href="#">Цены</a>
+        <a href="#">О нас</a>
+        <a href="">Отзывы</a>
+        <a href="">Контакты</a>
+      </div>
+    </div>
     </header>
 
     <main class="main">
@@ -254,6 +274,14 @@
         </div>
     </footer>
 
+    <script>
+    const burger = document.getElementById('burger');
+    const mobileNav = document.getElementById('mobileNav');
+
+    burger.addEventListener('click', () => {
+      mobileNav.classList.toggle('show');
+    });
+  </script>
 
 </body>
 

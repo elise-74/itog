@@ -557,6 +557,42 @@ ul {
     font-size: 0.9rem;
 }
 
+/* Бургер */
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.burger span {
+    width: 25px;
+    height: 3px;
+    background: var(--dark);
+    border-radius: 2px;
+}
+
+/* Мобильное меню */
+.mobile-nav {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    background: #fff;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.mobile-nav.show {
+    display: flex;
+}
+
+
 /* Адаптивность */
 @media (max-width: 992px) {
     .section-title {
@@ -580,8 +616,10 @@ ul {
     }
 }
 
+
+
 @media (max-width: 768px) {
-    .nav {
+    nav {
         position: fixed;
         top: 80px;
         left: -100%;
@@ -593,8 +631,17 @@ ul {
         z-index: 999;
         flex-direction: column;
         padding: 30px;
+        display: none;
+    }
+   
+    .burger {
+    display: flex;
     }
     
+    .hero {
+    grid-template-columns: 1fr;
+    }
+
     .nav.active {
         left: 0;
     }
@@ -656,3 +703,4 @@ ul {
         flex-direction: column;
     }
 }
+
